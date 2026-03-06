@@ -1,0 +1,23 @@
+/* src/index.css — minimal Tailwind v4 setup */
+@import "tailwindcss";
+
+/* Keep box-sizing without wiping default margins */
+*, ::before, ::after { box-sizing: border-box; }
+
+/* Basic page scaffolding only */
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Intentionally no global a/h1/button rules —
+   let Tailwind utilities control appearance. */
